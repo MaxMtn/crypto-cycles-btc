@@ -1,10 +1,10 @@
 {
   "asset": "eth",
   "asset_name": "Ethereum",
-  "generated_date": "2026-12-02",
+  "generated_date": "2026-12-03",
   "current_cycle": {
     "halving_number": 4,
-    "days_since_halving": 956
+    "days_since_halving": 957
   },
   "reference_cycles_used": [
     2,
@@ -16,44 +16,44 @@
   "caveat": "Comparaison basée sur seulement 2 cycles historiques complets : chaque écart peut refléter le hasard autant qu'un signal réel. Le cycle actuel diffère structurellement des précédents (ETF spot, flux institutionnels, contexte de taux) : ne pas traiter l'historique comme un gabarit fiable. Ceci n'est pas une prédiction. Le cycle 1 est écarté de la comparaison : l'historique de Ethereum commence le 2015-08-08 et ne les couvre pas entièrement. Ethereum n'a pas de halving : son cycle est ici aligné sur les halvings du Bitcoin, en supposant que celui-ci pilote le reste du marché. C'est une hypothèse de lecture, pas un fait.",
   "metrics": {
     "drawdown_pct": {
-      "current_value": -65.9416,
+      "current_value": -66.5167,
       "historical_values_same_day": {
-        "cycle_2": -89.335,
-        "cycle_3": -74.645
+        "cycle_2": -89.5952,
+        "cycle_3": -74.6302
       },
-      "historical_min": -89.335,
-      "historical_median": -81.99,
-      "historical_max": -74.645,
+      "historical_min": -89.5952,
+      "historical_median": -82.1127,
+      "historical_max": -74.6302,
       "rank_percentile_exact_day": 100.0,
       "rank_percentile_windowed": 100.0,
       "windowed_sample_size": 58,
       "window_days": 14
     },
     "mvrv": {
-      "current_value": 0.8311,
+      "current_value": 0.8201,
       "historical_values_same_day": {
-        "cycle_2": 0.5718,
-        "cycle_3": 0.812
+        "cycle_2": 0.5706,
+        "cycle_3": 0.8121
       },
-      "historical_min": 0.5718,
-      "historical_median": 0.6919,
-      "historical_max": 0.812,
+      "historical_min": 0.5706,
+      "historical_median": 0.6914,
+      "historical_max": 0.8121,
       "rank_percentile_exact_day": 100.0,
-      "rank_percentile_windowed": 86.2,
+      "rank_percentile_windowed": 82.8,
       "windowed_sample_size": 58,
       "window_days": 14
     },
     "mayer_multiple": {
-      "current_value": 0.7869,
+      "current_value": 0.7745,
       "historical_values_same_day": {
-        "cycle_2": 0.8132,
-        "cycle_3": 0.8718
+        "cycle_2": 0.7992,
+        "cycle_3": 0.8741
       },
-      "historical_min": 0.8132,
-      "historical_median": 0.8425,
-      "historical_max": 0.8718,
+      "historical_min": 0.7992,
+      "historical_median": 0.8367,
+      "historical_max": 0.8741,
       "rank_percentile_exact_day": 0.0,
-      "rank_percentile_windowed": 37.9,
+      "rank_percentile_windowed": 27.6,
       "windowed_sample_size": 58,
       "window_days": 14
     }
