@@ -1,10 +1,10 @@
 {
   "asset": "btc",
   "asset_name": "Bitcoin",
-  "generated_date": "2026-12-03",
+  "generated_date": "2026-12-04",
   "current_cycle": {
     "halving_number": 4,
-    "days_since_halving": 957
+    "days_since_halving": 958
   },
   "reference_cycles_used": [
     1,
@@ -15,47 +15,47 @@
   "caveat": "Comparaison basée sur seulement 3 cycles historiques complets : chaque écart peut refléter le hasard autant qu'un signal réel. Le cycle actuel diffère structurellement des précédents (ETF spot, flux institutionnels, contexte de taux) : ne pas traiter l'historique comme un gabarit fiable. Ceci n'est pas une prédiction.",
   "metrics": {
     "drawdown_pct": {
-      "current_value": -57.5526,
+      "current_value": -63.8146,
       "historical_values_same_day": {
-        "cycle_1": -74.2144,
-        "cycle_2": -80.1825,
-        "cycle_3": -75.0708
+        "cycle_1": -74.6469,
+        "cycle_2": -79.8972,
+        "cycle_3": -75.0897
       },
-      "historical_min": -80.1825,
-      "historical_median": -75.0708,
-      "historical_max": -74.2144,
+      "historical_min": -79.8972,
+      "historical_median": -75.0897,
+      "historical_max": -74.6469,
       "rank_percentile_exact_day": 100.0,
       "rank_percentile_windowed": 100.0,
       "windowed_sample_size": 87,
       "window_days": 14
     },
     "mvrv": {
-      "current_value": 1.0106,
+      "current_value": 0.8676,
       "historical_values_same_day": {
-        "cycle_1": 1.0183,
-        "cycle_2": 0.8905,
-        "cycle_3": 0.8459
+        "cycle_1": 1.0013,
+        "cycle_2": 0.9033,
+        "cycle_3": 0.8457
       },
-      "historical_min": 0.8459,
-      "historical_median": 0.8905,
-      "historical_max": 1.0183,
-      "rank_percentile_exact_day": 66.7,
-      "rank_percentile_windowed": 94.3,
+      "historical_min": 0.8457,
+      "historical_median": 0.9033,
+      "historical_max": 1.0013,
+      "rank_percentile_exact_day": 33.3,
+      "rank_percentile_windowed": 44.8,
       "windowed_sample_size": 87,
       "window_days": 14
     },
     "mayer_multiple": {
-      "current_value": 0.7444,
+      "current_value": 0.636,
       "historical_values_same_day": {
-        "cycle_1": 1.1775,
-        "cycle_2": 0.7559,
-        "cycle_3": 0.8381
+        "cycle_1": 1.1587,
+        "cycle_2": 0.769,
+        "cycle_3": 0.8403
       },
-      "historical_min": 0.7559,
-      "historical_median": 0.8381,
-      "historical_max": 1.1775,
+      "historical_min": 0.769,
+      "historical_median": 0.8403,
+      "historical_max": 1.1587,
       "rank_percentile_exact_day": 0.0,
-      "rank_percentile_windowed": 16.1,
+      "rank_percentile_windowed": 0.0,
       "windowed_sample_size": 87,
       "window_days": 14
     }

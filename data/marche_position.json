@@ -1,10 +1,10 @@
 {
   "asset": "marche",
   "asset_name": "BTC Dominance",
-  "generated_date": "2026-12-03",
+  "generated_date": "2026-12-04",
   "current_cycle": {
     "halving_number": 4,
-    "days_since_halving": 957
+    "days_since_halving": 958
   },
   "reference_cycles_used": [
     2,
@@ -14,56 +14,56 @@
   "caveat": "Comparaison basée sur seulement 2 cycles historiques complets : chaque écart peut refléter le hasard autant qu'un signal réel. Le cycle actuel diffère structurellement des précédents (ETF spot, flux institutionnels, contexte de taux) : ne pas traiter l'historique comme un gabarit fiable. Ceci n'est pas une prédiction. Ces indicateurs reposent sur un panier figé de 11 actifs suivis sans interruption depuis 2016, hors stablecoins et jetons enveloppés. Ce panier ne représente pas tout le marché : il est composé des survivants de 2016, et les alts qui ont dominé ensuite (BNB, SOL, ADA...) n'y figurent pas. La part du Bitcoin y dérive donc à la hausse pour une raison de composition, pas de marché. Comparer la FORME à l'intérieur d'un cycle a du sens ; comparer les NIVEAUX d'un cycle à l'autre n'en a pas, d'où l'affichage en base 100 au halving.",
   "metrics": {
     "dominance_base100": {
-      "current_value": 106.062,
+      "current_value": 105.736,
       "historical_values_same_day": {
-        "cycle_2": 63.56,
-        "cycle_3": 80.698
+        "cycle_2": 63.444,
+        "cycle_3": 80.821
       },
-      "historical_min": 63.56,
-      "historical_median": 72.129,
-      "historical_max": 80.698,
+      "historical_min": 63.444,
+      "historical_median": 72.1325,
+      "historical_max": 80.821,
       "rank_percentile_exact_day": 100.0,
       "rank_percentile_windowed": 100.0,
       "windowed_sample_size": 58,
       "window_days": 14
     },
     "dominance_btc": {
-      "current_value": 77.2215,
+      "current_value": 76.9841,
       "historical_values_same_day": {
-        "cycle_2": 52.7466,
-        "cycle_3": 60.7608
+        "cycle_2": 52.6504,
+        "cycle_3": 60.8534
       },
-      "historical_min": 52.7466,
-      "historical_median": 56.7537,
-      "historical_max": 60.7608,
+      "historical_min": 52.6504,
+      "historical_median": 56.7519,
+      "historical_max": 60.8534,
       "rank_percentile_exact_day": 100.0,
       "rank_percentile_windowed": 100.0,
       "windowed_sample_size": 58,
       "window_days": 14
     },
     "ratio_base100": {
-      "current_value": 62.799,
+      "current_value": 64.403,
       "historical_values_same_day": {
-        "cycle_2": 219.6,
-        "cycle_3": 335.363
+        "cycle_2": 221.703,
+        "cycle_3": 334.848
       },
-      "historical_min": 219.6,
-      "historical_median": 277.4815,
-      "historical_max": 335.363,
+      "historical_min": 221.703,
+      "historical_median": 278.2755,
+      "historical_max": 334.848,
       "rank_percentile_exact_day": 0.0,
       "rank_percentile_windowed": 0.0,
       "windowed_sample_size": 58,
       "window_days": 14
     },
     "ratio_eth_btc": {
-      "current_value": 0.0305,
+      "current_value": 0.0313,
       "historical_values_same_day": {
-        "cycle_2": 0.0369,
-        "cycle_3": 0.0725
+        "cycle_2": 0.0372,
+        "cycle_3": 0.0724
       },
-      "historical_min": 0.0369,
-      "historical_median": 0.0547,
-      "historical_max": 0.0725,
+      "historical_min": 0.0372,
+      "historical_median": 0.0548,
+      "historical_max": 0.0724,
       "rank_percentile_exact_day": 0.0,
       "rank_percentile_windowed": 0.0,
       "windowed_sample_size": 58,
